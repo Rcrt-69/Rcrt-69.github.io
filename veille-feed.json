@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-28T15:01:39.271Z",
+  "updated": "2026-11-28T23:21:04.939Z",
   "theme": "Cybersécurité & software en sport automobile",
   "source": "Google News RSS (recherches multiples, filtrées par pertinence)",
-  "liveCount": 43,
+  "liveCount": 52,
   "items": [
     {
       "title": "F1 – Ferrari manque de chevaux : le logiciel sauve les meubles, pas le moteur !",
@@ -15,6 +15,12 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0J0RWpQRmJTMTJyUHdlck82enM2Qzc4WWsxMGtjQlpFc3FucThnMjZoc3ltTG80a2RiY0c2Yk1ySXNVMm5oRkJFM3NHVFY2OVFraGxsSFBUZTdWSVJvdzg1T0E1c1RpTHgwR3BEUGtvWUFGY3FUSi03Y2VmX0U3NENZM2ZiVGtPck9CcWR4Z1c1TjViM2N1eE4zZnUxWkFMUHdzS0tsY0phcG53Q2NKVmcxdkNNMEkyTHhBcw?oc=5",
       "source": "Presse Agence",
       "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Formule 1. Alpine mise sur l’intelligence artificielle avec Adobe",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnJ5RWJJMVQxVVAwOXZoUEJibnNqUmh1QnEzYlI3VzJsRWF6azNVRF80X0w2cFhaeXNTYjJkbnZUdDJUZ0ozb3hJZl9qc1gyRktrNzkyLTVoOTVReG1oWmU5M0NjeEkwRUhOZElTbng0eTNGQUZFMjBJVDduQTR6T1ZHb1FzRkdBejhoZkI0eUR4NTRWaHl4SDFybw?oc=5",
+      "source": "Sport Business Club",
+      "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "Formule E mise sur la simulation multiphysique pour augmenter les performances de sa monoplace Gen4",
@@ -51,12 +57,6 @@
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMEY5YlFLR3pYZWxFeWhScjVBdHJ2RjRoM2h0UXY2ZXhkY1J2UEpMWDdUZVJhbkxGNW5JcEQwbDdUZ3ljaHNHWFh2cUNzM3BuRy0yeFdTNHc0eldhYWRtTEdiZjRDYlFRNGpHdG9rZkF3SlpXeGhwUnJNd1dVREJnVXFzdXlUa0g3QUtfZWxZYTQ2eFF0T1Rub2JFUExtbEtIY242Y0NHUGhjQnhvdXh2MVhKTERCQ0FsSmhIODlJdWRmcWFwVDJSdjNwZGVnS0lna0dqY1NRX2ZxbXN6QWMzN3VIYVZ6dVFXSHhWMTFQS1R3SzZmWnc?oc=5",
       "source": "Sports Auto Moto",
       "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Les pilotes de F1 qualifient la panne logicielle du GP de Bahreïn d'“horrible” et d'“inacceptable”",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42Y21IbUN4RVNaaEt5NUdRY0FfeWRocHp6el9mTGtLcGtqMlJzUFdETF9UYjByRW5PYnQwcm5ucHBhX0oyY2Q2M1M0d3JkQnFIUEVLdmJJZUY1REVMYmE2RGhiVEUzTVdEZW5jbGFjRVR0Y0c2SzIxdmo2VkVnNW8?oc=5",
-      "source": "AutoNext.co",
-      "pubDate": "Sun, 04 Oct 2026 20:06:16 GMT"
     }
   ]
 }

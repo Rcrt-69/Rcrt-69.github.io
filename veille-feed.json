@@ -1,15 +1,9 @@
 {
-  "updated": "2026-11-28T23:21:04.939Z",
+  "updated": "2026-11-29T15:02:05.120Z",
   "theme": "Cybersécurité & software en sport automobile",
   "source": "Google News RSS (recherches multiples, filtrées par pertinence)",
-  "liveCount": 52,
+  "liveCount": 20,
   "items": [
-    {
-      "title": "F1 – Ferrari manque de chevaux : le logiciel sauve les meubles, pas le moteur !",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmUyTmMta2plRm5wOEhGZThjdnpRUHpxazR5THc3OUZZSmJlNnZaQzFUWTQ5T3VoN3RQdTktWTVUeUI1RWEyZ2hwZlVSZUpEbVdyQkxkcDRRcE1ReVpBTHBYb2ZDbzBFNTFxUjVEaFF1Tkp0YUZBME55Y2pHYWlCemVaN3JUOVc0SEpTRFUtUFhkb3haaE9OQy1PYzB0ZkxYTEE?oc=5",
-      "source": "Paddock GP",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
     {
       "title": "Williams F1 choisit Keeper Security pour protéger ses données",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0J0RWpQRmJTMTJyUHdlck82enM2Qzc4WWsxMGtjQlpFc3FucThnMjZoc3ltTG80a2RiY0c2Yk1ySXNVMm5oRkJFM3NHVFY2OVFraGxsSFBUZTdWSVJvdzg1T0E1c1RpTHgwR3BEUGtvWUFGY3FUSi03Y2VmX0U3NENZM2ZiVGtPck9CcWR4Z1c1TjViM2N1eE4zZnUxWkFMUHdzS0tsY0phcG53Q2NKVmcxdkNNMEkyTHhBcw?oc=5",
@@ -17,46 +11,52 @@
       "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Formule 1. Alpine mise sur l’intelligence artificielle avec Adobe",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNnJ5RWJJMVQxVVAwOXZoUEJibnNqUmh1QnEzYlI3VzJsRWF6azNVRF80X0w2cFhaeXNTYjJkbnZUdDJUZ0ozb3hJZl9qc1gyRktrNzkyLTVoOTVReG1oWmU5M0NjeEkwRUhOZElTbng0eTNGQUZFMjBJVDduQTR6T1ZHb1FzRkdBejhoZkI0eUR4NTRWaHl4SDFybw?oc=5",
-      "source": "Sport Business Club",
-      "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT"
+      "title": "What F1 racing can teach us about telemetry",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTBOeV9kWXZlWWdfTDJOaVpxOVpxeHZyZXp5aVhGX2I3Nm82ekRNYklrdjF4S2t6bzJXekxlZjYxZVdib1hEd28zd3RkVTBncnhFSGpQSlRYQ0dqaXg1R1N5NVlURmp4Y3dXeTV5TWZjVy1hb3RxUldoM2ZGU1kzNE9FNm80OG5n?oc=5",
+      "source": "Zscaler",
+      "pubDate": "Sun, 04 Oct 2026 16:10:22 GMT"
     },
     {
-      "title": "Formule E mise sur la simulation multiphysique pour augmenter les performances de sa monoplace Gen4",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcGlKdXZ5RUI4VjJPcG16QXAya3ZSdFRaME1CZy1XcTA5MzVFRERrR3ZNQ2VlYmFvbklISkE4QXlxTjF6SG9iRVZacWxEeFJuMWJ4UVphQjRiRnpINGtyUTF6N3JvRF9scVVoUzd1LWdOWnZZWGszTHJPS0Nza2RhTHl1TDhmWDg4N1gzMndsekJrMUNIOW5jWDFpM3ctS3JvRmlBZmVIYnl2MjJFQW5zckZLbE8tajBhZmdxMmZkRTVyS3doc3B2U19DM2JTVzJvVlpQRW11Um4zUnM0b3NtZ1dfeXB0V0RyaWxMSFRCVzUzMTh0dkNMQm9lUmRLVV8yUFhhYkpYU2Z6YmdNX2JPcXZIeHd3QWRsamxiVlZBaXI?oc=5",
-      "source": "L'Usine Digitale",
-      "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
+      "title": "La quantique arrive en F1 : Alpine signe un partenariat de simulation hybride",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHZFbDJUbGZIc3dKYWVOYTBGR2FYYjJuSlZDTk9XZjBVNDM1b3B3MzdVSl93N3NQT0dveHFVY3pHQ3M5S1RGMjZVOXF3U21GYWQxY3l4bEU3WFpFdGtRWjJBZDQ5bGV6Z2dzU2I4V25XLTFZLWw4WTA0M3E2eHdReENPWWtGYUdWcXdQYUhoZjRMb2V0V3hqQ1ZxeVNabk1LT2ZZb0JsNkFfNkhtN1JHY0V1ZFBiU0lGSXc4UmlSdGFBV1oxQUI3QVlwQnFFcjgxNVE?oc=5",
+      "source": "Nextgen-Auto.com",
+      "pubDate": "Tue, 15 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "La FIA a conclu son enquête sur le bug logiciel en Malaisie, une solution temporaire utilisée à Singapour",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzEySWprejBZbkNpdkpGWi1tY3B2SGkzYmJiMFFySnluazh0OGxmNFdKSjM2a0xkRG05QUVkQ1c2NVgxSFlTdXFXM3ZyUUVWXzUtalNDYmRVNndsdlcyNU5qSThGX28tdlN4TktNWnRBRDhFUk5rSlhpdHA0b2UxQjR1QXNWeHBXM2czak10c2E2TTR2SldpaVRGZ1VaSVRPWlg4WVFZSlZNUG42N1RlazRiQlJSSDZhRWZxNzNFOGpwcFk3ZElkSnNncUZzTGZMVGVzaEFZS2QyTkFRNWpUZ1dTdlpJX2RWcGExTw?oc=5",
-      "source": "L'Équipe",
-      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
+      "title": "Cybersécurité et stockage, Ferrari et Aston Martin dévoilent leurs plans pour la Formule 1",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHM5MDZyNjROMExCNGFZSEJUU1J5d2cwcE9qRzRPdTJtc0R1WlhZVmk4cXVtVzV0NzJWX0pMVElGTHJudnp3UWwwWm1OZUFjcEw1SjRITHZQOFRtd3lIS0JHRmRjMnFlM1NjaVlXQ3cxVE9tY093T1hwMDRpb294V3pDWU9ZNFpWM1Nab25JeDg0T2c2QTJ2Z0NWV1RZZ0pBS3VRUVNQQ0RLdk1mRGRycEFkczBXMUROWjJlOElzdzROazF4UWNNM0p4QXBneGs?oc=5",
+      "source": "ZDNET",
+      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "La FIA veut contrôler les logiciels en F1, après un incident en piste en Malaisie",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGdhV3ZrOWlSTGFRYkdtMnJtNElVRllITDF0d3VKcXl6NHA4c2s0ZWdPV3B4d3JOTjhhUkZwTE9YbWg1bkpMcjU0M29OTWw2Qm1xa3FEUy1ILTJhUS1FVW02eTFRX0pGN0RTdHM4eUlyTjNMaHZIMWlTRjBxVm1qemFUVWNYZnZxNUxUTDV1eUE?oc=5",
-      "source": "RDS",
-      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
+      "title": "Cadillac F1 investit dans le même simulateur de pointe que Ferrari et McLaren",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMG1IbkRsdjUxZkplZTlPN0dleU9IZ0w3amh4eEJkNFpsSTdUNFhYZnB5Y0Q0eHg2SENEcnpxNW5nWGF1YkVhc0kzLXZLMXdmTnJhVnlxVzlrSGtuQ1R0d3luVTJoTEVVQWxySGt5dFBzZGplNERablVLUVMzZ3hPY2VwdW9DTkdQZFZ4SFFDU2pPYjltQkRlbXNzYnV4M2FJQ2d4SURpdWpJNlB3Q3dBejhaZGc0b0hFd2twSjJvdS15RlJsRjJjbW1RcVZabTh3bHY4cA?oc=5",
+      "source": "Nextgen-Auto.com",
+      "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "F1 : la FIA corrige le logiciel moteur pluie après le chaos du départ en Malaisie",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOODViT3ZHMW5NUXY1UUctTU9pSGtXcGs1ZDY5ck9Dajd0cDc0QndQV19MQU9aZnAwMXZRTDZLYWpQU3hZN1FJVTdZaE1Zc2JFWmpxTlNXcTdUaHdPYjU4T1JNNnBmdlNvNmhEdzJ3MGtzc25Pa0Q0dmlXdWNqczhpSVRUQ0s2TEpZak5VUjlXb0p5Rm93dGNHM19mVlBURWU1UjFPUFM3Z25LbUVyM09YYklEZGM?oc=5",
+      "title": "Cadillac nous ouvre les portes de son simulateur F1",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSllBNTkyVFhzSF93ZTk3RjVwYUN3a2hNd0RRRTRvYnVUQ2ZCT2NJeW1uV3lpaXl0cnZPV2w5Mi10bmNlOHdtVVdTdFZvNUNEbEMzY1FKLTE0YlhRWDlKSHMtbXJ2dktuanJPTV81a3NFdWcxN1ZxMWtNbld5b1k2RDlvdw?oc=5",
+      "source": "Mobiwisy",
+      "pubDate": "Fri, 20 Mar 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Formule 1 : Mercedes F1 propulse sa performance dans l’ère du cloud et de l’IA avec Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmktQWZRVFE1TmtPa096RlVJLXdZNHZOUXFZUXFiZUd0c013VlhrUXhxMlRoWEZiZ0lSSy0xV29ESEhuYmtUcUVIRVphNDk2MWxfTFVBcnJ4S3ZwNTBHQmpCeHJiUXhuRXhqLVRzcUdocjI1enNpbjBqRFNKNlp1enhycWRoMEFrN2dYN0p6X0l1cTBlQWkxcEpEMDJSMm9yVkpMVE9ZcFNyY0JrR3l5MGhIZXhlb0kx?oc=5",
+      "source": "Paddock GP",
+      "pubDate": "Fri, 23 Jan 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Le retour des simulations de F1 de Geoff Crammond en 2026",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVDFGLXFWcmxjNEQtNzEwX29wUllNRzFXRmlEZVk0T1Y2UUJPVzNNakVxS2VvcWRNWTd2ZXBYMXNkYy13SUl3d0l2RTBJNllSS2xIVGt6bjFZLVJadVlIUWxtVS1ONS0yU3lWbWVkNUcyeUM5bEpGNzNnY1pHdFdKR1lxRXZuOG9UNFg1Qw?oc=5",
+      "source": "Playscope",
+      "pubDate": "Sat, 20 Dec 2025 08:00:00 GMT"
+    },
+    {
+      "title": "BWT Alpine F1 x Arctic Wolf : la cybersécurité qui accélère la performance en Formule 1 🚀🔐",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObHdaOWl1dUcxLWFqdWljVHZKVlZpejZhYVJRZ2tJSlN4cXQ0ZkR1TjJuSDgzaXlhUzU3SEc4SG05eE5HaThIM3ZiYW9CZTA4RVc0UFRuWXFZMjRhdFVhMnpWWTFTdXR0cnJodTlBUlkzM1F2Z0ZIMXhvQXpXYmU1Q1E4dmNxLWF6c0ZiWGFGeWVzNEQzQ1pwVE5XZ09IaTZoX3puS09fTGZ3N2Y2TDlqclQxNUMxNHBVQWYwaA?oc=5",
       "source": "Blog Joinsteer",
-      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "F1 - GP de Bahreïn 2026 : d'où vient le problème logiciel ayant retardé le départ ?",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFUyNDNUMi1fcUYtNDVQdk9oNEFHQnk5bTl6ZEdfQm9oTEdidjBtY3kzRVFrdU5wUFc5R2YtV0hLWEk1cTZlYk1haHVseXZyaUQ4c3RnM3JJZXJBU3Z5WWNjMER1NEhEZmhPb3h5TWVBRHc3S3REaFhMcHNQV1VNTmtONHpLUVZLUmg5Nk9GNFhYRVAyYndzdGN6alBhSXFXRm9lM2lzV0gtX3U2WC15UWVhY2wta2N6OHA3YjdZUWJDUlE0Nm5zRTFHTTk?oc=5",
-      "source": "Sport Auto",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Grand Prix de Bahreïn : la FIA explique le bug logiciel qui a semé le chaos avant le départ à Sepang",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMEY5YlFLR3pYZWxFeWhScjVBdHJ2RjRoM2h0UXY2ZXhkY1J2UEpMWDdUZVJhbkxGNW5JcEQwbDdUZ3ljaHNHWFh2cUNzM3BuRy0yeFdTNHc0eldhYWRtTEdiZjRDYlFRNGpHdG9rZkF3SlpXeGhwUnJNd1dVREJnVXFzdXlUa0g3QUtfZWxZYTQ2eFF0T1Rub2JFUExtbEtIY242Y0NHUGhjQnhvdXh2MVhKTERCQ0FsSmhIODlJdWRmcWFwVDJSdjNwZGVnS0lna0dqY1NRX2ZxbXN6QWMzN3VIYVZ6dVFXSHhWMTFQS1R3SzZmWnc?oc=5",
-      "source": "Sports Auto Moto",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
+      "pubDate": "Mon, 15 Dec 2025 08:00:00 GMT"
     }
   ]
 }

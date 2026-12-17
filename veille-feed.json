@@ -1,21 +1,9 @@
 {
-  "updated": "2026-12-17T12:21:49.195Z",
+  "updated": "2026-12-17T21:46:14.678Z",
   "theme": "Cybersécurité & software en sport automobile",
   "source": "Google News RSS (recherches multiples, filtrées par pertinence)",
-  "liveCount": 54,
+  "liveCount": 51,
   "items": [
-    {
-      "title": "Honda dément que son logiciel de 2027 explique la performance d'Aston Martin à Abu Dabi",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmpqNlVHZUdvR2ZtS1FQWlpiMjktQnJ4UjI4LWhna1ZlZlA1MTJVNXhzNlllMWUwN0FWdXFlam9KMmZBVFpPdXg0SnljN2xWUWlrUUhPRkhoSXZtR3B1eUM5cHhmR2JHei1NVzNsUzF1Q2h3NEtieE90Sy1walJNb01LVWpWYkdoa2VPOENkSXNSRmVIOWRWLXBNS01KM3hJUHhUUFRMdG9uZUVJbm9uMmJR?oc=5",
-      "source": "Foro3D",
-      "pubDate": "Wed, 16 Dec 2026 05:18:02 GMT"
-    },
-    {
-      "title": "REVEALED: Driver ratings in Codemasters' new F1 2020 game",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1FVNUlZdVY3UHZuVXdCT0hsd0kxdzJnLVlNUkw3dVNJQkJCc3ZBYkVLX2JEMlExUXpsR0VjTFRYVW1oSUlQRm5aSTlidEtFcV9WMmYwc0RuTnlmcXRnNGlfRFd0SVhNaTNya1YyaEQzclg4aXJoUkFBeDMtbnJaS2lrNzFhaTlwNTZJTFNqTE5MUUY0OEJnZmxxWElOeEdPYkVjSXlmWHFjX2k5c1NpV1JTRldxYXczbUIyRUotbjkzUQ?oc=5",
-      "source": "Formula 1",
-      "pubDate": "Wed, 16 Dec 2026 01:21:42 GMT"
-    },
     {
       "title": "F1 – Ferrari manque de chevaux : le logiciel sauve les meubles, pas le moteur !",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmUyTmMta2plRm5wOEhGZThjdnpRUHpxazR5THc3OUZZSmJlNnZaQzFUWTQ5T3VoN3RQdTktWTVUeUI1RWEyZ2hwZlVSZUpEbVdyQkxkcDRRcE1ReVpBTHBYb2ZDbzBFNTFxUjVEaFF1Tkp0YUZBME55Y2pHYWlCemVaN3JUOVc0SEpTRFUtUFhkb3haaE9OQy1PYzB0ZkxYTEE?oc=5",
@@ -57,6 +45,18 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOODViT3ZHMW5NUXY1UUctTU9pSGtXcGs1ZDY5ck9Dajd0cDc0QndQV19MQU9aZnAwMXZRTDZLYWpQU3hZN1FJVTdZaE1Zc2JFWmpxTlNXcTdUaHdPYjU4T1JNNnBmdlNvNmhEdzJ3MGtzc25Pa0Q0dmlXdWNqczhpSVRUQ0s2TEpZak5VUjlXb0p5Rm93dGNHM19mVlBURWU1UjFPUFM3Z25LbUVyM09YYklEZGM?oc=5",
       "source": "Blog Joinsteer",
       "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "F1 - GP de Bahreïn 2026 : d'où vient le problème logiciel ayant retardé le départ ?",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFUyNDNUMi1fcUYtNDVQdk9oNEFHQnk5bTl6ZEdfQm9oTEdidjBtY3kzRVFrdU5wUFc5R2YtV0hLWEk1cTZlYk1haHVseXZyaUQ4c3RnM3JJZXJBU3Z5WWNjMER1NEhEZmhPb3h5TWVBRHc3S3REaFhMcHNQV1VNTmtONHpLUVZLUmg5Nk9GNFhYRVAyYndzdGN6alBhSXFXRm9lM2lzV0gtX3U2WC15UWVhY2wta2N6OHA3YjdZUWJDUlE0Nm5zRTFHTTk?oc=5",
+      "source": "Sport Auto",
+      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Grand Prix de Bahreïn : la FIA explique le bug logiciel qui a semé le chaos avant le départ à Sepang",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMEY5YlFLR3pYZWxFeWhScjVBdHJ2RjRoM2h0UXY2ZXhkY1J2UEpMWDdUZVJhbkxGNW5JcEQwbDdUZ3ljaHNHWFh2cUNzM3BuRy0yeFdTNHc0eldhYWRtTEdiZjRDYlFRNGpHdG9rZkF3SlpXeGhwUnJNd1dVREJnVXFzdXlUa0g3QUtfZWxZYTQ2eFF0T1Rub2JFUExtbEtIY242Y0NHUGhjQnhvdXh2MVhKTERCQ0FsSmhIODlJdWRmcWFwVDJSdjNwZGVnS0lna0dqY1NRX2ZxbXN6QWMzN3VIYVZ6dVFXSHhWMTFQS1R3SzZmWnc?oc=5",
+      "source": "Sports Auto Moto",
+      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
     }
   ]
 }

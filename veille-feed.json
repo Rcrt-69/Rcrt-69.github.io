@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T11:29:03.998Z",
+  "updated": "2026-12-19T20:52:25.902Z",
   "theme": "Cybersécurité & software en sport automobile",
   "source": "Google News RSS (recherches multiples, filtrées par pertinence)",
-  "liveCount": 44,
+  "liveCount": 55,
   "items": [
     {
       "title": "Honda dément que son logiciel de 2027 explique la performance d'Aston Martin à Abu Dabi",
@@ -17,10 +17,22 @@
       "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "Cadillac confirme que Valtteri Bottas pilotera dans son écurie de Formule 1 en 2027 - F1",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQejRJc0E2U1ZSWUJKZTdDempUM2NSVnM2ZkJ4TDFSVHpzOHFFZFI0dWdIemgtZUZKYXphZjd3WGV5SGlEWl9sdmlCNU9hVGlfWktTa2dNVVZzRWpJdEtkeHlNOXI1d1JRQ1liVmp5Z3doQTEwQ2w4Y3Fka2NhajNnQmoxZEllMkFZSXlLM0lxd0NOT1hKSUJFYkxFdmtpNXFiQllaeTJvT2lteklvMUZaWGpGMEptcDNldExFZ0M4a0ltYTI2TDlDeTBWVUhwZUNPVkJuZG0zVERQR092eVBoTUhhZ0c0NDd0b2lISldyd1MteHpC?oc=5",
+      "source": "Sports - Orange",
+      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title": "F1 – Ferrari manque de chevaux : le logiciel sauve les meubles, pas le moteur !",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmUyTmMta2plRm5wOEhGZThjdnpRUHpxazR5THc3OUZZSmJlNnZaQzFUWTQ5T3VoN3RQdTktWTVUeUI1RWEyZ2hwZlVSZUpEbVdyQkxkcDRRcE1ReVpBTHBYb2ZDbzBFNTFxUjVEaFF1Tkp0YUZBME55Y2pHYWlCemVaN3JUOVc0SEpTRFUtUFhkb3haaE9OQy1PYzB0ZkxYTEE?oc=5",
       "source": "Paddock GP",
       "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Williams F1 choisit Keeper Security pour protéger ses données",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0J0RWpQRmJTMTJyUHdlck82enM2Qzc4WWsxMGtjQlpFc3FucThnMjZoc3ltTG80a2RiY0c2Yk1ySXNVMm5oRkJFM3NHVFY2OVFraGxsSFBUZTdWSVJvdzg1T0E1c1RpTHgwR3BEUGtvWUFGY3FUSi03Y2VmX0U3NENZM2ZiVGtPck9CcWR4Z1c1TjViM2N1eE4zZnUxWkFMUHdzS0tsY0phcG53Q2NKVmcxdkNNMEkyTHhBcw?oc=5",
+      "source": "Presse Agence",
+      "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "Formule 1. Alpine mise sur l’intelligence artificielle avec Adobe",
@@ -45,18 +57,6 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGdhV3ZrOWlSTGFRYkdtMnJtNElVRllITDF0d3VKcXl6NHA4c2s0ZWdPV3B4d3JOTjhhUkZwTE9YbWg1bkpMcjU0M29OTWw2Qm1xa3FEUy1ILTJhUS1FVW02eTFRX0pGN0RTdHM4eUlyTjNMaHZIMWlTRjBxVm1qemFUVWNYZnZxNUxUTDV1eUE?oc=5",
       "source": "RDS",
       "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "F1 : la FIA corrige le logiciel moteur pluie après le chaos du départ en Malaisie",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOODViT3ZHMW5NUXY1UUctTU9pSGtXcGs1ZDY5ck9Dajd0cDc0QndQV19MQU9aZnAwMXZRTDZLYWpQU3hZN1FJVTdZaE1Zc2JFWmpxTlNXcTdUaHdPYjU4T1JNNnBmdlNvNmhEdzJ3MGtzc25Pa0Q0dmlXdWNqczhpSVRUQ0s2TEpZak5VUjlXb0p5Rm93dGNHM19mVlBURWU1UjFPUFM3Z25LbUVyM09YYklEZGM?oc=5",
-      "source": "Blog Joinsteer",
-      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "F1 - GP de Bahreïn 2026 : d'où vient le problème logiciel ayant retardé le départ ?",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFUyNDNUMi1fcUYtNDVQdk9oNEFHQnk5bTl6ZEdfQm9oTEdidjBtY3kzRVFrdU5wUFc5R2YtV0hLWEk1cTZlYk1haHVseXZyaUQ4c3RnM3JJZXJBU3Z5WWNjMER1NEhEZmhPb3h5TWVBRHc3S3REaFhMcHNQV1VNTmtONHpLUVZLUmg5Nk9GNFhYRVAyYndzdGN6alBhSXFXRm9lM2lzV0gtX3U2WC15UWVhY2wta2N6OHA3YjdZUWJDUlE0Nm5zRTFHTTk?oc=5",
-      "source": "Sport Auto",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
     }
   ]
 }

@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-27T21:52:43.857Z",
+  "updated": "2026-12-28T15:34:26.546Z",
   "theme": "Cybersécurité & software en sport automobile",
   "source": "Google News RSS (recherches multiples, filtrées par pertinence)",
-  "liveCount": 56,
+  "liveCount": 57,
   "items": [
+    {
+      "title": "Formula 1 selects AWS as Official Cloud and Machine Learning Provider",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcjBSamVRLUNoNjV1RzRxVTc5OE1mYkEwXy1NLXhVYXdUM0sxSHItbHk2TENmbHZ3UmZ6djFLT09aV3lydTRhOHd6NUZjbm96VVllbEVJZ3dwVGFPaUlXUUpLU0JPYndVM1I4RFU5ZFZpWnV2dzdFVEhIdl9WdVN2QlY2MURLeGcwY2h0Q1dMNV9DYjYxNlFrTlFQc3JKajlOSWVLSFdPdXpOOWRPMl9mY0d4MzRUVDhGSWZNMWg5UmZJdWtMSXUyVFE3aE40V0dMMzNF?oc=5",
+      "source": "Formula 1",
+      "pubDate": "Sun, 27 Dec 2026 09:24:12 GMT"
+    },
     {
       "title": "Simulateur de F1, le cockpit de luxe à 90 000 livres",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUFpId3Q2RUp4TzNmaDdPX3lGTmFJZGNWTlA0MW5WSTkwakdOTi1Hel9RRnhpdWNmT1BwSDNhbHlsUHZfd05ncTVnNXUwZF8zWUZmOXJIQ2NXWW1Ganl2eE0xRmwwZy1PNzljMVVEOXFka2dCZVZBRFdjSHd3bURNcS1KNkp1N3hpOXlGZWFHdkhUMUl6SDVGbHFBelNBVGJwTmFkNkNn?oc=5",
@@ -51,12 +57,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcGlKdXZ5RUI4VjJPcG16QXAya3ZSdFRaME1CZy1XcTA5MzVFRERrR3ZNQ2VlYmFvbklISkE4QXlxTjF6SG9iRVZacWxEeFJuMWJ4UVphQjRiRnpINGtyUTF6N3JvRF9scVVoUzd1LWdOWnZZWGszTHJPS0Nza2RhTHl1TDhmWDg4N1gzMndsekJrMUNIOW5jWDFpM3ctS3JvRmlBZmVIYnl2MjJFQW5zckZLbE8tajBhZmdxMmZkRTVyS3doc3B2U19DM2JTVzJvVlpQRW11Um4zUnM0b3NtZ1dfeXB0V0RyaWxMSFRCVzUzMTh0dkNMQm9lUmRLVV8yUFhhYkpYU2Z6YmdNX2JPcXZIeHd3QWRsamxiVlZBaXI?oc=5",
       "source": "L'Usine Digitale",
       "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "La FIA a conclu son enquête sur le bug logiciel en Malaisie, une solution temporaire utilisée à Singapour",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzEySWprejBZbkNpdkpGWi1tY3B2SGkzYmJiMFFySnluazh0OGxmNFdKSjM2a0xkRG05QUVkQ1c2NVgxSFlTdXFXM3ZyUUVWXzUtalNDYmRVNndsdlcyNU5qSThGX28tdlN4TktNWnRBRDhFUk5rSlhpdHA0b2UxQjR1QXNWeHBXM2czak10c2E2TTR2SldpaVRGZ1VaSVRPWlg4WVFZSlZNUG42N1RlazRiQlJSSDZhRWZxNzNFOGpwcFk3ZElkSnNncUZzTGZMVGVzaEFZS2QyTkFRNWpUZ1dTdlpJX2RWcGExTw?oc=5",
-      "source": "L'Équipe",
-      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T01:28:51.160Z",
+  "updated": "2026-12-29T14:32:30.666Z",
   "theme": "Cybersécurité & software en sport automobile",
   "source": "Google News RSS (recherches multiples, filtrées par pertinence)",
-  "liveCount": 58,
+  "liveCount": 57,
   "items": [
     {
       "title": "Formula 1 selects AWS as Official Cloud and Machine Learning Provider",
@@ -35,12 +35,6 @@
       "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "F1 – Ferrari manque de chevaux : le logiciel sauve les meubles, pas le moteur !",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmUyTmMta2plRm5wOEhGZThjdnpRUHpxazR5THc3OUZZSmJlNnZaQzFUWTQ5T3VoN3RQdTktWTVUeUI1RWEyZ2hwZlVSZUpEbVdyQkxkcDRRcE1ReVpBTHBYb2ZDbzBFNTFxUjVEaFF1Tkp0YUZBME55Y2pHYWlCemVaN3JUOVc0SEpTRFUtUFhkb3haaE9OQy1PYzB0ZkxYTEE?oc=5",
-      "source": "Paddock GP",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "Williams F1 choisit Keeper Security pour protéger ses données",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0J0RWpQRmJTMTJyUHdlck82enM2Qzc4WWsxMGtjQlpFc3FucThnMjZoc3ltTG80a2RiY0c2Yk1ySXNVMm5oRkJFM3NHVFY2OVFraGxsSFBUZTdWSVJvdzg1T0E1c1RpTHgwR3BEUGtvWUFGY3FUSi03Y2VmX0U3NENZM2ZiVGtPck9CcWR4Z1c1TjViM2N1eE4zZnUxWkFMUHdzS0tsY0phcG53Q2NKVmcxdkNNMEkyTHhBcw?oc=5",
       "source": "Presse Agence",
@@ -57,6 +51,12 @@
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcGlKdXZ5RUI4VjJPcG16QXAya3ZSdFRaME1CZy1XcTA5MzVFRERrR3ZNQ2VlYmFvbklISkE4QXlxTjF6SG9iRVZacWxEeFJuMWJ4UVphQjRiRnpINGtyUTF6N3JvRF9scVVoUzd1LWdOWnZZWGszTHJPS0Nza2RhTHl1TDhmWDg4N1gzMndsekJrMUNIOW5jWDFpM3ctS3JvRmlBZmVIYnl2MjJFQW5zckZLbE8tajBhZmdxMmZkRTVyS3doc3B2U19DM2JTVzJvVlpQRW11Um4zUnM0b3NtZ1dfeXB0V0RyaWxMSFRCVzUzMTh0dkNMQm9lUmRLVV8yUFhhYkpYU2Z6YmdNX2JPcXZIeHd3QWRsamxiVlZBaXI?oc=5",
       "source": "L'Usine Digitale",
       "pubDate": "Fri, 09 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "La FIA a conclu son enquête sur le bug logiciel en Malaisie, une solution temporaire utilisée à Singapour",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzEySWprejBZbkNpdkpGWi1tY3B2SGkzYmJiMFFySnluazh0OGxmNFdKSjM2a0xkRG05QUVkQ1c2NVgxSFlTdXFXM3ZyUUVWXzUtalNDYmRVNndsdlcyNU5qSThGX28tdlN4TktNWnRBRDhFUk5rSlhpdHA0b2UxQjR1QXNWeHBXM2czak10c2E2TTR2SldpaVRGZ1VaSVRPWlg4WVFZSlZNUG42N1RlazRiQlJSSDZhRWZxNzNFOGpwcFk3ZElkSnNncUZzTGZMVGVzaEFZS2QyTkFRNWpUZ1dTdlpJX2RWcGExTw?oc=5",
+      "source": "L'Équipe",
+      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT"
     }
   ]
 }
